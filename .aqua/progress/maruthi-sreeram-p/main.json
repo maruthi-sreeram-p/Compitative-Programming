@@ -1,3 +1,4 @@
 {"version":1,"timeZone":"Asia/Calcutta","entries":[
+{"id":"1f519d3c-2775-4000-8925-fe360b40976a","platform":"geeksforgeeks","slug":"dominant-pairs","title":"dominant pairs","url":"https://www.geeksforgeeks.org/problems/dominant-pairs/1","language":"Java","difficulty":"","path":"GeeksforGeeks/dominant-pairs/dominant-pairs.java","timestamp":1798314497290,"syncedAt":1798314504106},
 {"id":"b5dee5c9-e5d0-438b-909f-aa0e71885f48","platform":"leetcode","slug":"invalid-tweets","title":"1683. Invalid Tweets","url":"https://leetcode.com/problems/invalid-tweets/","language":"MySQL","problemNumber":"1683","difficulty":"Easy","path":"LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt","timestamp":1798312732852,"syncedAt":1798312740291}
 ]}

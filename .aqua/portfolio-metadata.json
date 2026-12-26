@@ -5,17 +5,19 @@
   "brandingTemplateVersion": 1,
   "repository": "maruthi-sreeram-p/Compitative-Programming",
   "account": "maruthi-sreeram-p",
-  "uniqueProblems": 1,
+  "uniqueProblems": 2,
   "difficulty": {
     "easy": 1,
     "hard": 0,
     "medium": 0,
-    "unknown": 0
+    "unknown": 1
   },
   "languages": {
+    "Java": 1,
     "MySQL": 1
   },
   "platforms": {
+    "geeksforgeeks": 1,
     "leetcode": 1
   }
 }

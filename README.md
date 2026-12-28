@@ -17,10 +17,10 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Problems solved | **2** |
+| Problems solved | **3** |
 | Primary language | **Java** |
-| Current streak | **1 days** |
-| Longest streak | **1 days** |
+| Current streak | **2 days** |
+| Longest streak | **2 days** |
 
 </details>
 
@@ -30,8 +30,8 @@
 
 <table width="100%">
 <tr><th align="left">Platform</th><th align="right">Solved</th><th align="left">Share of solved</th><th align="left">Status</th><th align="left">Directory</th></tr>
-<tr><td><strong>LeetCode</strong></td><td align="right">1</td><td><code>█████░░░░░</code> 50.0%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
-<tr><td><strong>GeeksforGeeks</strong></td><td align="right">1</td><td><code>█████░░░░░</code> 50.0%</td><td><strong>🟢 Active</strong></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
+<tr><td><strong>LeetCode</strong></td><td align="right">2</td><td><code>███████░░░</code> 66.7%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
+<tr><td><strong>GeeksforGeeks</strong></td><td align="right">1</td><td><code>███░░░░░░░</code> 33.3%</td><td><strong>🟢 Active</strong></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
 <tr><td><strong>CodeChef</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="CodeChef/">CodeChef/ ↗</a></td></tr>
 <tr><td><strong>HackerRank</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
 </table>
@@ -49,17 +49,17 @@
 
 <table width="100%">
 <tr><th align="left">Difficulty</th><th align="right">Solved</th><th align="right">Ratio</th></tr>
-<tr><td>🟢 Easy</td><td align="right"><strong>1</strong></td><td align="right">50.0%</td></tr>
+<tr><td>🟢 Easy</td><td align="right"><strong>2</strong></td><td align="right">66.7%</td></tr>
 <tr><td>🟡 Medium</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
 <tr><td>🔴 Hard</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
-<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">50.0%</td></tr>
-<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>2</strong></td><td align="right"><strong>100.0%</strong></td></tr>
+<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">33.3%</td></tr>
+<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>3</strong></td><td align="right"><strong>100.0%</strong></td></tr>
 </table>
 
 <table width="100%">
 <tr><th align="left">Language</th><th align="right">Problems</th><th align="right">Ratio</th><th align="left">Progress</th></tr>
-<tr><td><strong>Java</strong></td><td align="right">1</td><td align="right">50.0%</td><td>`███░░░`</td></tr>
-<tr><td><strong>MySQL</strong></td><td align="right">1</td><td align="right">50.0%</td><td>`███░░░`</td></tr>
+<tr><td><strong>Java</strong></td><td align="right">2</td><td align="right">66.7%</td><td>`████░░`</td></tr>
+<tr><td><strong>MySQL</strong></td><td align="right">1</td><td align="right">33.3%</td><td>`██░░░░`</td></tr>
 </table>
 </details>
 
@@ -76,9 +76,9 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Active coding days (last 12 months) | **1** |
-| Current coding streak | **1 days** |
-| Longest coding streak | **1 days** |
+| Active coding days (last 12 months) | **2** |
+| Current coding streak | **2 days** |
+| Longest coding streak | **2 days** |
 
 </details>
 
@@ -103,7 +103,7 @@
 | 5,000 | 🔒 Upcoming |
 | 10,000 | 🔒 Upcoming |
 
-Next milestone: **10 problems** — 8 remaining.
+Next milestone: **10 problems** — 7 remaining.
 
 </details>
 
@@ -113,13 +113,14 @@ Next milestone: **10 problems** — 8 remaining.
 
 <table width="100%">
 <tr><th>#</th><th align="left">Problem</th><th>Platform</th><th>Difficulty</th><th>Language</th><th>Solved on</th><th>Solution</th></tr>
-<tr><td align="center">1</td><td><a href="https://www.geeksforgeeks.org/problems/dominant-pairs/1">dominant pairs ↗</a></td><td><kbd>🟢 GeeksforGeeks</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>☕ Java</kbd></td><td>27 Dec 2026</td><td><a href="GeeksforGeeks/dominant-pairs/dominant-pairs.java">View code ↗</a></td></tr>
-<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/invalid-tweets/">1683. Invalid Tweets ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>&lt;/&gt; MySQL</kbd></td><td>27 Dec 2026</td><td><a href="LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt">View code ↗</a></td></tr>
+<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/merge-strings-alternately/">1768. Merge Strings Alternately ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>28 Dec 2026</td><td><a href="LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java">View code ↗</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://www.geeksforgeeks.org/problems/dominant-pairs/1">dominant pairs ↗</a></td><td><kbd>🟢 GeeksforGeeks</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>☕ Java</kbd></td><td>27 Dec 2026</td><td><a href="GeeksforGeeks/dominant-pairs/dominant-pairs.java">View code ↗</a></td></tr>
+<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/invalid-tweets/">1683. Invalid Tweets ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>&lt;/&gt; MySQL</kbd></td><td>27 Dec 2026</td><td><a href="LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt">View code ↗</a></td></tr>
 </table>
 
 ---
 
-<h3>📚 Solved Problems Catalog <code>2 Problems</code></h3>
+<h3>📚 Solved Problems Catalog <code>3 Problems</code></h3>
 
 <p>Explore my coding solutions across platforms, languages and difficulty levels.</p>
 
@@ -139,10 +140,11 @@ Next milestone: **10 problems** — 8 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">🟢 Easy (1)</summary>
+<summary align="center">🟢 Easy (2)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [1768. Merge Strings Alternately](LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java) | LeetCode |
 | [1683. Invalid Tweets](LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt) | LeetCode |
 
 </details>
@@ -169,10 +171,11 @@ Next milestone: **10 problems** — 8 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">☕ Java (1)</summary>
+<summary align="center">☕ Java (2)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [1768. Merge Strings Alternately](LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java) | LeetCode |
 | [dominant pairs](GeeksforGeeks/dominant-pairs/dominant-pairs.java) | GeeksforGeeks |
 
 </details>
@@ -219,6 +222,7 @@ Next milestone: **10 problems** — 8 remaining.
 
 | Problem | Solution |
 | --- | --- |
+| [1768. 1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | [Java](LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java) |
 | [1683. 1683. Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | [MySQL](LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt) |
 
 </td>
@@ -259,7 +263,7 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 <tr><td align="center">
 
 <details>
-<summary align="center">View All 2 Solved Problems</summary>
+<summary align="center">View All 3 Solved Problems</summary>
 
 <table align="center">
 <tr>
@@ -267,8 +271,9 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [dominant pairs](https://www.geeksforgeeks.org/problems/dominant-pairs/1) | GeeksforGeeks | <kbd>⚪ Unknown</kbd> | Java | 27 Dec 2026 | [Java](GeeksforGeeks/dominant-pairs/dominant-pairs.java) | — |
-| 2 | [1683. Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 27 Dec 2026 | [MySQL](LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt) | — |
+| 1 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java) | — |
+| 2 | [dominant pairs](https://www.geeksforgeeks.org/problems/dominant-pairs/1) | GeeksforGeeks | <kbd>⚪ Unknown</kbd> | Java | 27 Dec 2026 | [Java](GeeksforGeeks/dominant-pairs/dominant-pairs.java) | — |
+| 3 | [1683. Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 27 Dec 2026 | [MySQL](LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt) | — |
 
 </td>
 </tr>

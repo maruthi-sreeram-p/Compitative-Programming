@@ -19,7 +19,7 @@
 | --- | ---: |
 | Problems solved | **3** |
 | Primary language | **Java** |
-| Current streak | **2 days** |
+| Current streak | **0 days** |
 | Longest streak | **2 days** |
 
 </details>
@@ -77,7 +77,7 @@
 | Statistic | Value |
 | --- | ---: |
 | Active coding days (last 12 months) | **2** |
-| Current coding streak | **2 days** |
+| Current coding streak | **0 days** |
 | Longest coding streak | **2 days** |
 
 </details>

@@ -17,7 +17,7 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Problems solved | **5** |
+| Problems solved | **6** |
 | Primary language | **Java** |
 | Current streak | **1 days** |
 | Longest streak | **2 days** |
@@ -30,8 +30,8 @@
 
 <table width="100%">
 <tr><th align="left">Platform</th><th align="right">Solved</th><th align="left">Share of solved</th><th align="left">Status</th><th align="left">Directory</th></tr>
-<tr><td><strong>LeetCode</strong></td><td align="right">4</td><td><code>████████░░</code> 80.0%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
-<tr><td><strong>GeeksforGeeks</strong></td><td align="right">1</td><td><code>██░░░░░░░░</code> 20.0%</td><td><strong>🟢 Active</strong></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
+<tr><td><strong>LeetCode</strong></td><td align="right">5</td><td><code>████████░░</code> 83.3%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
+<tr><td><strong>GeeksforGeeks</strong></td><td align="right">1</td><td><code>██░░░░░░░░</code> 16.7%</td><td><strong>🟢 Active</strong></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
 <tr><td><strong>CodeChef</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="CodeChef/">CodeChef/ ↗</a></td></tr>
 <tr><td><strong>HackerRank</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
 </table>
@@ -49,17 +49,17 @@
 
 <table width="100%">
 <tr><th align="left">Difficulty</th><th align="right">Solved</th><th align="right">Ratio</th></tr>
-<tr><td>🟢 Easy</td><td align="right"><strong>4</strong></td><td align="right">80.0%</td></tr>
+<tr><td>🟢 Easy</td><td align="right"><strong>5</strong></td><td align="right">83.3%</td></tr>
 <tr><td>🟡 Medium</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
 <tr><td>🔴 Hard</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
-<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">20.0%</td></tr>
-<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>5</strong></td><td align="right"><strong>100.0%</strong></td></tr>
+<tr><td>⚪ Unknown</td><td align="right"><strong>1</strong></td><td align="right">16.7%</td></tr>
+<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>6</strong></td><td align="right"><strong>100.0%</strong></td></tr>
 </table>
 
 <table width="100%">
 <tr><th align="left">Language</th><th align="right">Problems</th><th align="right">Ratio</th><th align="left">Progress</th></tr>
-<tr><td><strong>Java</strong></td><td align="right">4</td><td align="right">80.0%</td><td>`█████░`</td></tr>
-<tr><td><strong>MySQL</strong></td><td align="right">1</td><td align="right">20.0%</td><td>`█░░░░░`</td></tr>
+<tr><td><strong>Java</strong></td><td align="right">5</td><td align="right">83.3%</td><td>`█████░`</td></tr>
+<tr><td><strong>MySQL</strong></td><td align="right">1</td><td align="right">16.7%</td><td>`█░░░░░`</td></tr>
 </table>
 </details>
 
@@ -103,7 +103,7 @@
 | 5,000 | 🔒 Upcoming |
 | 10,000 | 🔒 Upcoming |
 
-Next milestone: **10 problems** — 5 remaining.
+Next milestone: **10 problems** — 4 remaining.
 
 </details>
 
@@ -113,16 +113,16 @@ Next milestone: **10 problems** — 5 remaining.
 
 <table width="100%">
 <tr><th>#</th><th align="left">Problem</th><th>Platform</th><th>Difficulty</th><th>Language</th><th>Solved on</th><th>Solution</th></tr>
-<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/shuffle-the-array/">Q2. Shuffle the Array ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/shuffle-the-array/shuffle-the-array.java">View code ↗</a></td></tr>
-<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/concatenation-of-array/description/">Q1. Concatenation of Array ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/concatenation-of-array/concatenation-of-array.java">View code ↗</a></td></tr>
-<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/merge-strings-alternately/">1768. Merge Strings Alternately ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>28 Dec 2026</td><td><a href="LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java">View code ↗</a></td></tr>
-<tr><td align="center">4</td><td><a href="https://www.geeksforgeeks.org/problems/dominant-pairs/1">dominant pairs ↗</a></td><td><kbd>🟢 GeeksforGeeks</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>☕ Java</kbd></td><td>27 Dec 2026</td><td><a href="GeeksforGeeks/dominant-pairs/dominant-pairs.java">View code ↗</a></td></tr>
-<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/invalid-tweets/">1683. Invalid Tweets ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>&lt;/&gt; MySQL</kbd></td><td>27 Dec 2026</td><td><a href="LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt">View code ↗</a></td></tr>
+<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/max-consecutive-ones/">Q3. Max Consecutive Ones ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/max-consecutive-ones/max-consecutive-ones.java">View code ↗</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/shuffle-the-array/">Q2. Shuffle the Array ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/shuffle-the-array/shuffle-the-array.java">View code ↗</a></td></tr>
+<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/concatenation-of-array/description/">Q1. Concatenation of Array ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/concatenation-of-array/concatenation-of-array.java">View code ↗</a></td></tr>
+<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/merge-strings-alternately/">1768. Merge Strings Alternately ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>28 Dec 2026</td><td><a href="LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java">View code ↗</a></td></tr>
+<tr><td align="center">5</td><td><a href="https://www.geeksforgeeks.org/problems/dominant-pairs/1">dominant pairs ↗</a></td><td><kbd>🟢 GeeksforGeeks</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>☕ Java</kbd></td><td>27 Dec 2026</td><td><a href="GeeksforGeeks/dominant-pairs/dominant-pairs.java">View code ↗</a></td></tr>
 </table>
 
 ---
 
-<h3>📚 Solved Problems Catalog <code>5 Problems</code></h3>
+<h3>📚 Solved Problems Catalog <code>6 Problems</code></h3>
 
 <p>Explore my coding solutions across platforms, languages and difficulty levels.</p>
 
@@ -142,10 +142,11 @@ Next milestone: **10 problems** — 5 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">🟢 Easy (4)</summary>
+<summary align="center">🟢 Easy (5)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [Q3. Max Consecutive Ones](LeetCode/max-consecutive-ones/max-consecutive-ones.java) | LeetCode |
 | [Q2. Shuffle the Array](LeetCode/shuffle-the-array/shuffle-the-array.java) | LeetCode |
 | [Q1. Concatenation of Array](LeetCode/concatenation-of-array/concatenation-of-array.java) | LeetCode |
 | [1768. Merge Strings Alternately](LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java) | LeetCode |
@@ -175,10 +176,11 @@ Next milestone: **10 problems** — 5 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">☕ Java (4)</summary>
+<summary align="center">☕ Java (5)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [Q3. Max Consecutive Ones](LeetCode/max-consecutive-ones/max-consecutive-ones.java) | LeetCode |
 | [Q2. Shuffle the Array](LeetCode/shuffle-the-array/shuffle-the-array.java) | LeetCode |
 | [Q1. Concatenation of Array](LeetCode/concatenation-of-array/concatenation-of-array.java) | LeetCode |
 | [1768. Merge Strings Alternately](LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java) | LeetCode |
@@ -228,6 +230,7 @@ Next milestone: **10 problems** — 5 remaining.
 
 | Problem | Solution |
 | --- | --- |
+| [Q3. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | [Java](LeetCode/max-consecutive-ones/max-consecutive-ones.java) |
 | [Q2. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | [Java](LeetCode/shuffle-the-array/shuffle-the-array.java) |
 | [Q1. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/description/) | [Java](LeetCode/concatenation-of-array/concatenation-of-array.java) |
 | [1768. 1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | [Java](LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java) |
@@ -271,7 +274,7 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 <tr><td align="center">
 
 <details>
-<summary align="center">View All 5 Solved Problems</summary>
+<summary align="center">View All 6 Solved Problems</summary>
 
 <table align="center">
 <tr>
@@ -279,11 +282,12 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Q2. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/shuffle-the-array/shuffle-the-array.java) | — |
-| 2 | [Q1. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/description/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/concatenation-of-array/concatenation-of-array.java) | — |
-| 3 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java) | — |
-| 4 | [dominant pairs](https://www.geeksforgeeks.org/problems/dominant-pairs/1) | GeeksforGeeks | <kbd>⚪ Unknown</kbd> | Java | 27 Dec 2026 | [Java](GeeksforGeeks/dominant-pairs/dominant-pairs.java) | — |
-| 5 | [1683. Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 27 Dec 2026 | [MySQL](LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt) | — |
+| 1 | [Q3. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/max-consecutive-ones/max-consecutive-ones.java) | — |
+| 2 | [Q2. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/shuffle-the-array/shuffle-the-array.java) | — |
+| 3 | [Q1. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/description/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/concatenation-of-array/concatenation-of-array.java) | — |
+| 4 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java) | — |
+| 5 | [dominant pairs](https://www.geeksforgeeks.org/problems/dominant-pairs/1) | GeeksforGeeks | <kbd>⚪ Unknown</kbd> | Java | 27 Dec 2026 | [Java](GeeksforGeeks/dominant-pairs/dominant-pairs.java) | — |
+| 6 | [1683. Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 27 Dec 2026 | [MySQL](LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt) | — |
 
 </td>
 </tr>

@@ -17,10 +17,10 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Problems solved | **11** |
+| Problems solved | **12** |
 | Primary language | **Java** |
-| Current streak | **3 days** |
-| Longest streak | **3 days** |
+| Current streak | **4 days** |
+| Longest streak | **4 days** |
 
 </details>
 
@@ -30,8 +30,8 @@
 
 <table width="100%">
 <tr><th align="left">Platform</th><th align="right">Solved</th><th align="left">Share of solved</th><th align="left">Status</th><th align="left">Directory</th></tr>
-<tr><td><strong>LeetCode</strong></td><td align="right">9</td><td><code>████████░░</code> 81.8%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
-<tr><td><strong>GeeksforGeeks</strong></td><td align="right">2</td><td><code>██░░░░░░░░</code> 18.2%</td><td><strong>🟢 Active</strong></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
+<tr><td><strong>LeetCode</strong></td><td align="right">10</td><td><code>████████░░</code> 83.3%</td><td><strong>🟢 Active</strong></td><td><a href="LeetCode/">LeetCode/ ↗</a></td></tr>
+<tr><td><strong>GeeksforGeeks</strong></td><td align="right">2</td><td><code>██░░░░░░░░</code> 16.7%</td><td><strong>🟢 Active</strong></td><td><a href="GeeksforGeeks/">GeeksforGeeks/ ↗</a></td></tr>
 <tr><td><strong>CodeChef</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="CodeChef/">CodeChef/ ↗</a></td></tr>
 <tr><td><strong>HackerRank</strong></td><td align="right">0</td><td><code>░░░░░░░░░░</code> 0.0%</td><td><span>⚪ No solutions yet</span></td><td><a href="HackerRank/">HackerRank/ ↗</a></td></tr>
 </table>
@@ -49,17 +49,17 @@
 
 <table width="100%">
 <tr><th align="left">Difficulty</th><th align="right">Solved</th><th align="right">Ratio</th></tr>
-<tr><td>🟢 Easy</td><td align="right"><strong>9</strong></td><td align="right">81.8%</td></tr>
+<tr><td>🟢 Easy</td><td align="right"><strong>10</strong></td><td align="right">83.3%</td></tr>
 <tr><td>🟡 Medium</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
 <tr><td>🔴 Hard</td><td align="right"><strong>0</strong></td><td align="right">0.0%</td></tr>
-<tr><td>⚪ Unknown</td><td align="right"><strong>2</strong></td><td align="right">18.2%</td></tr>
-<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>11</strong></td><td align="right"><strong>100.0%</strong></td></tr>
+<tr><td>⚪ Unknown</td><td align="right"><strong>2</strong></td><td align="right">16.7%</td></tr>
+<tr><td><strong>🏆 Total</strong></td><td align="right"><strong>12</strong></td><td align="right"><strong>100.0%</strong></td></tr>
 </table>
 
 <table width="100%">
 <tr><th align="left">Language</th><th align="right">Problems</th><th align="right">Ratio</th><th align="left">Progress</th></tr>
-<tr><td><strong>Java</strong></td><td align="right">7</td><td align="right">63.6%</td><td>`████░░`</td></tr>
-<tr><td><strong>MySQL</strong></td><td align="right">4</td><td align="right">36.4%</td><td>`██░░░░`</td></tr>
+<tr><td><strong>Java</strong></td><td align="right">8</td><td align="right">66.7%</td><td>`████░░`</td></tr>
+<tr><td><strong>MySQL</strong></td><td align="right">4</td><td align="right">33.3%</td><td>`██░░░░`</td></tr>
 </table>
 </details>
 
@@ -76,9 +76,9 @@
 
 | Statistic | Value |
 | --- | ---: |
-| Active coding days (last 12 months) | **5** |
-| Current coding streak | **3 days** |
-| Longest coding streak | **3 days** |
+| Active coding days (last 12 months) | **6** |
+| Current coding streak | **4 days** |
+| Longest coding streak | **4 days** |
 
 </details>
 
@@ -103,7 +103,7 @@
 | 5,000 | 🔒 Upcoming |
 | 10,000 | 🔒 Upcoming |
 
-Next milestone: **25 problems** — 14 remaining.
+Next milestone: **25 problems** — 13 remaining.
 
 </details>
 
@@ -113,16 +113,16 @@ Next milestone: **25 problems** — 14 remaining.
 
 <table width="100%">
 <tr><th>#</th><th align="left">Problem</th><th>Platform</th><th>Difficulty</th><th>Language</th><th>Solved on</th><th>Solution</th></tr>
-<tr><td align="center">1</td><td><a href="https://www.geeksforgeeks.org/problems/majority-element-1587115620/1">Majority Element ↗</a></td><td><kbd>🟢 GeeksforGeeks</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>☕ Java</kbd></td><td>01 Jan 2027</td><td><a href="GeeksforGeeks/majority-element-1587115620/majority-element-1587115620.java">View code ↗</a></td></tr>
-<tr><td align="center">2</td><td><a href="https://leetcode.com/problems/majority-element/description/">169. Majority Element ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>01 Jan 2027</td><td><a href="LeetCode/0169-majority-element/0169-majority-element.java">View code ↗</a></td></tr>
-<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/find-customer-referee/">Q4. Find Customer Referee ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>&lt;/&gt; MySQL</kbd></td><td>31 Dec 2026</td><td><a href="LeetCode/find-customer-referee/find-customer-referee-mysql.txt">View code ↗</a></td></tr>
-<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/employees-earning-more-than-their-managers/">Q2. Employees Earning More Than Their Managers ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>&lt;/&gt; MySQL</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/employees-earning-more-than-their-managers/employees-earning-more-than-their-managers-mysql.txt">View code ↗</a></td></tr>
-<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/combine-two-tables/">Q1. Combine Two Tables ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>&lt;/&gt; MySQL</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/combine-two-tables/combine-two-tables-mysql.txt">View code ↗</a></td></tr>
+<tr><td align="center">1</td><td><a href="https://leetcode.com/problems/first-bad-version/">278. First Bad Version ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>02 Jan 2027</td><td><a href="LeetCode/0278-first-bad-version/0278-first-bad-version.java">View code ↗</a></td></tr>
+<tr><td align="center">2</td><td><a href="https://www.geeksforgeeks.org/problems/majority-element-1587115620/1">Majority Element ↗</a></td><td><kbd>🟢 GeeksforGeeks</kbd></td><td align="center"><kbd>⚪ Unknown</kbd></td><td><kbd>☕ Java</kbd></td><td>01 Jan 2027</td><td><a href="GeeksforGeeks/majority-element-1587115620/majority-element-1587115620.java">View code ↗</a></td></tr>
+<tr><td align="center">3</td><td><a href="https://leetcode.com/problems/majority-element/description/">169. Majority Element ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>☕ Java</kbd></td><td>01 Jan 2027</td><td><a href="LeetCode/0169-majority-element/0169-majority-element.java">View code ↗</a></td></tr>
+<tr><td align="center">4</td><td><a href="https://leetcode.com/problems/find-customer-referee/">Q4. Find Customer Referee ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>&lt;/&gt; MySQL</kbd></td><td>31 Dec 2026</td><td><a href="LeetCode/find-customer-referee/find-customer-referee-mysql.txt">View code ↗</a></td></tr>
+<tr><td align="center">5</td><td><a href="https://leetcode.com/problems/employees-earning-more-than-their-managers/">Q2. Employees Earning More Than Their Managers ↗</a></td><td><kbd>🟠 LeetCode</kbd></td><td align="center"><kbd>🟢 Easy</kbd></td><td><kbd>&lt;/&gt; MySQL</kbd></td><td>30 Dec 2026</td><td><a href="LeetCode/employees-earning-more-than-their-managers/employees-earning-more-than-their-managers-mysql.txt">View code ↗</a></td></tr>
 </table>
 
 ---
 
-<h3>📚 Solved Problems Catalog <code>11 Problems</code></h3>
+<h3>📚 Solved Problems Catalog <code>12 Problems</code></h3>
 
 <p>Explore my coding solutions across platforms, languages and difficulty levels.</p>
 
@@ -142,10 +142,11 @@ Next milestone: **25 problems** — 14 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">🟢 Easy (9)</summary>
+<summary align="center">🟢 Easy (10)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [278. First Bad Version](LeetCode/0278-first-bad-version/0278-first-bad-version.java) | LeetCode |
 | [169. Majority Element](LeetCode/0169-majority-element/0169-majority-element.java) | LeetCode |
 | [Q4. Find Customer Referee](LeetCode/find-customer-referee/find-customer-referee-mysql.txt) | LeetCode |
 | [Q2. Employees Earning More Than Their Managers](LeetCode/employees-earning-more-than-their-managers/employees-earning-more-than-their-managers-mysql.txt) | LeetCode |
@@ -180,10 +181,11 @@ Next milestone: **25 problems** — 14 remaining.
 <tr><td align="center">
 
 <details>
-<summary align="center">☕ Java (7)</summary>
+<summary align="center">☕ Java (8)</summary>
 
 | Solution | Platform |
 | :--- | :---: |
+| [278. First Bad Version](LeetCode/0278-first-bad-version/0278-first-bad-version.java) | LeetCode |
 | [Majority Element](GeeksforGeeks/majority-element-1587115620/majority-element-1587115620.java) | GeeksforGeeks |
 | [169. Majority Element](LeetCode/0169-majority-element/0169-majority-element.java) | LeetCode |
 | [Q3. Max Consecutive Ones](LeetCode/max-consecutive-ones/max-consecutive-ones.java) | LeetCode |
@@ -239,6 +241,7 @@ Next milestone: **25 problems** — 14 remaining.
 
 | Problem | Solution |
 | --- | --- |
+| [278. 278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | [Java](LeetCode/0278-first-bad-version/0278-first-bad-version.java) |
 | [169. 169. Majority Element](https://leetcode.com/problems/majority-element/description/) | [Java](LeetCode/0169-majority-element/0169-majority-element.java) |
 | [Q4. Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | [MySQL](LeetCode/find-customer-referee/find-customer-referee-mysql.txt) |
 | [Q2. Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | [MySQL](LeetCode/employees-earning-more-than-their-managers/employees-earning-more-than-their-managers-mysql.txt) |
@@ -288,7 +291,7 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 <tr><td align="center">
 
 <details>
-<summary align="center">View All 11 Solved Problems</summary>
+<summary align="center">View All 12 Solved Problems</summary>
 
 <table align="center">
 <tr>
@@ -296,23 +299,24 @@ No solved problems recorded for this platform yet. Browse the [HackerRank direct
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Majority Element](https://www.geeksforgeeks.org/problems/majority-element-1587115620/1) | GeeksforGeeks | <kbd>⚪ Unknown</kbd> | Java | 01 Jan 2027 | [Java](GeeksforGeeks/majority-element-1587115620/majority-element-1587115620.java) | — |
-| 2 | [169. Majority Element](https://leetcode.com/problems/majority-element/description/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 01 Jan 2027 | [Java](LeetCode/0169-majority-element/0169-majority-element.java) | — |
-| 3 | [Q4. Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 31 Dec 2026 | [MySQL](LeetCode/find-customer-referee/find-customer-referee-mysql.txt) | — |
-| 4 | [Q2. Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 30 Dec 2026 | [MySQL](LeetCode/employees-earning-more-than-their-managers/employees-earning-more-than-their-managers-mysql.txt) | — |
-| 5 | [Q1. Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 30 Dec 2026 | [MySQL](LeetCode/combine-two-tables/combine-two-tables-mysql.txt) | — |
-| 6 | [Q3. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/max-consecutive-ones/max-consecutive-ones.java) | — |
-| 7 | [Q2. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/shuffle-the-array/shuffle-the-array.java) | — |
-| 8 | [Q1. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/description/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/concatenation-of-array/concatenation-of-array.java) | — |
-| 9 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java) | — |
-| 10 | [dominant pairs](https://www.geeksforgeeks.org/problems/dominant-pairs/1) | GeeksforGeeks | <kbd>⚪ Unknown</kbd> | Java | 27 Dec 2026 | [Java](GeeksforGeeks/dominant-pairs/dominant-pairs.java) | — |
+| 1 | [278. First Bad Version](https://leetcode.com/problems/first-bad-version/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 02 Jan 2027 | [Java](LeetCode/0278-first-bad-version/0278-first-bad-version.java) | — |
+| 2 | [Majority Element](https://www.geeksforgeeks.org/problems/majority-element-1587115620/1) | GeeksforGeeks | <kbd>⚪ Unknown</kbd> | Java | 01 Jan 2027 | [Java](GeeksforGeeks/majority-element-1587115620/majority-element-1587115620.java) | — |
+| 3 | [169. Majority Element](https://leetcode.com/problems/majority-element/description/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 01 Jan 2027 | [Java](LeetCode/0169-majority-element/0169-majority-element.java) | — |
+| 4 | [Q4. Find Customer Referee](https://leetcode.com/problems/find-customer-referee/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 31 Dec 2026 | [MySQL](LeetCode/find-customer-referee/find-customer-referee-mysql.txt) | — |
+| 5 | [Q2. Employees Earning More Than Their Managers](https://leetcode.com/problems/employees-earning-more-than-their-managers/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 30 Dec 2026 | [MySQL](LeetCode/employees-earning-more-than-their-managers/employees-earning-more-than-their-managers-mysql.txt) | — |
+| 6 | [Q1. Combine Two Tables](https://leetcode.com/problems/combine-two-tables/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 30 Dec 2026 | [MySQL](LeetCode/combine-two-tables/combine-two-tables-mysql.txt) | — |
+| 7 | [Q3. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/max-consecutive-ones/max-consecutive-ones.java) | — |
+| 8 | [Q2. Shuffle the Array](https://leetcode.com/problems/shuffle-the-array/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/shuffle-the-array/shuffle-the-array.java) | — |
+| 9 | [Q1. Concatenation of Array](https://leetcode.com/problems/concatenation-of-array/description/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 30 Dec 2026 | [Java](LeetCode/concatenation-of-array/concatenation-of-array.java) | — |
+| 10 | [1768. Merge Strings Alternately](https://leetcode.com/problems/merge-strings-alternately/) | LeetCode | <kbd>🟢 Easy</kbd> | Java | 28 Dec 2026 | [Java](LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java) | — |
 
 </td>
 <td valign="top">
 
 | # | Problem | Platform | Difficulty | Language | Solved on | Solution | Tags |
 | ---: | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [1683. Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 27 Dec 2026 | [MySQL](LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt) | — |
+| 11 | [dominant pairs](https://www.geeksforgeeks.org/problems/dominant-pairs/1) | GeeksforGeeks | <kbd>⚪ Unknown</kbd> | Java | 27 Dec 2026 | [Java](GeeksforGeeks/dominant-pairs/dominant-pairs.java) | — |
+| 12 | [1683. Invalid Tweets](https://leetcode.com/problems/invalid-tweets/) | LeetCode | <kbd>🟢 Easy</kbd> | MySQL | 27 Dec 2026 | [MySQL](LeetCode/1683-invalid-tweets/1683-invalid-tweets-mysql.txt) | — |
 
 </td>
 </tr>
